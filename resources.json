@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Router",
+    "url": "https://docs.expo.dev/router/introduction/",
+    "reason": "Structure event URLs with file-based routes and test cold launch."
+  },
+  {
+    "name": "SQLite",
+    "url": "https://docs.expo.dev/versions/latest/sdk/sqlite/",
+    "reason": "Keep offline notes in a database with explicit migration steps."
+  },
+  {
+    "name": "SecureStore",
+    "url": "https://docs.expo.dev/versions/latest/sdk/securestore/",
+    "reason": "Separate small session values from the note database."
+  },
+  {
+    "name": "Linking",
+    "url": "https://docs.expo.dev/versions/latest/sdk/linking/",
+    "reason": "Inspect incoming URLs when custom URL routing is necessary."
+  },
+  {
+    "name": "Network",
+    "url": "https://docs.expo.dev/versions/latest/sdk/network/",
+    "reason": "Use network signals for messaging while still handling failed HTTP calls."
+  }
+]
